@@ -1,7 +1,7 @@
 **Please note this applies only to the RAQ550**
 
 | Starting Address  | Size | Name             | Description                            |
-|:-----------------:|:----:| ---------------- | -------------------------------------- |
+| ----------------- |:----:| ---------------- | -------------------------------------- |
 | 0x00100000 (1MB)  |      | RAM_LINUX_LOAD   | Linux Kernel base address              |
 | 0x01000000 (16MB) | 6MB  | RAM_DECOMP_AREA  | Buffer for decompressing kernel        |
 | 0x01600000 (22MB) | 1MB  | RAM_MONITOR_CODE | Monitor                                |
