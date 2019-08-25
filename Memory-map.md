@@ -1,4 +1,4 @@
-**Please note this applies only to the RAQ550**
+**Please note this probably applies only to the RAQ550**
 
 | Starting Address  | Size | Name             | Description                            |
 | ----------------- |:----:| ---------------- | -------------------------------------- |
